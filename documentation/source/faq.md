@@ -38,6 +38,6 @@ This font was initially based on the design of the Syriac characters in East Syr
 
 Because Idiqlat is already quite heavy, it does not come with a Bold weight. If you tried to turn on Bold using the application’s UI controls such as a “B” button you will get what is called “fake” Bold. This will not look good. It would be better to choose a lighter weight, to use underlining, or to choose another font in order to show emphasis.
 
-### *I notice that 0866 SYRIAC LETTER MALAYALAM BHA is dual-joining in your font. Whas that intentional?*
+### *I notice that 0866 SYRIAC LETTER MALAYALAM BHA is left-joining in your font. Whas that intentional?*
 
-Yes, it seems that Garushuni Malayalam does require the _bha_ to be dual-joining. A request has been submitted to Unicode for changing the joining behavior of bha.
+Yes, it seems that Garushuni Malayalam does require the _bha_ to be left-joining (isolate and initial forms only). A request has been submitted to Unicode for changing the joining behavior of _bha_.
