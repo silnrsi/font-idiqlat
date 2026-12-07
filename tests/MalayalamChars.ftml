@@ -73,7 +73,7 @@
   </testgroup>
 
   <testgroup label="New Malayalam characters">
-    <comment>Currently we cannot make bha dual joining. We will keep working on that. How do you feel about the shapes of all the characters?</comment>
+    <comment></comment>
     <test label="U+0860">
       <comment>ngaMalayalam-syriac</comment>
       <string>\u000860 \u000860\u00200D \u00200D\u000860\u00200D \u00200D\u000860 \u000860\u000860\u000860</string>
@@ -99,11 +99,11 @@
       <string>\u000865 \u000865\u00200D \u00200D\u000865\u00200D \u00200D\u000865 \u000865\u000865\u000865</string>
     </test>
     <test label="U+0866">
-      <comment>bhaMalayalam-syriac (NON joining)</comment>
+      <comment>bhaMalayalam-syriac (NON joining, should be left joining)</comment>
       <string>\u000866 \u000866\u00200D \u00200D\u000866\u00200D \u00200D\u000866 \u000866\u000866\u000866</string>
     </test>
     <test label="U+0866">
-      <comment>bhaMalayalam-syriac (NON joining)</comment>
+      <comment>bhaMalayalam-syriac (NON joining, should be left joining)</comment>
       <string>\u0866 \u000866\u000712 \u000712\u000866\u000712 \u000712\u000866 \u000712\u000866\u0715 \u000866\u000715 \u000715\u000866 </string>
     </test>
     <test label="U+0867">

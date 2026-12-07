@@ -222,41 +222,57 @@ lookup DalathRukkakha { # 0715 0742
 do let f = info("familyName");
    if f.find("Idiqlat") != -1 ; {
 
-@DualLinkAny = [@DualLinkIsol @DualLinkInit @DualLinkMedi @DualLinkFina] ;
-@RightLinkAny = [@RightLinkIsol @RightLinkFina] ;
+### Use the following if bha is changed to dual joining. Add the forms to the appropriate classes
+# @DualLinkAny = [@DualLinkIsol @DualLinkInit @DualLinkMedi @DualLinkFina] ;
+# @RightLinkAny = [@RightLinkIsol @RightLinkFina] ;
+# 
+# lookup connectBoth {
+#     sub @DualLinkIsol by @DualLinkMedi ;
+#     sub @DualLinkFina by @DualLinkMedi ;
+#     sub @DualLinkInit by @DualLinkMedi ;
+# } connectBoth;
+# 
+# lookup connectLeft {
+#     sub @DualLinkIsol  by @DualLinkFina ;
+#     sub @DualLinkInit  by @DualLinkMedi ;
+#     sub @RightLinkIsol by @RightLinkFina ;
+# } connectLeft;
+# 
+# lookup connectRight {
+#     sub @DualLinkIsol by @DualLinkInit ;
+#     sub @DualLinkFina by @DualLinkMedi ;
+# } connectRight;
+# 
+# lookup bhaForms {
+#   lookupflag IgnoreMarks ;
+#     sub [@DualLinkInit @DualLinkMedi zerowidthjoiner]
+#             [@DualLinkIsol @DualLinkInit @DualLinkFina]'  lookup connectBoth  
+#                 [@DualLinkAny @RightLinkAny zerowidthjoiner];
+#     
+#     sub [@DualLinkInit @DualLinkMedi zerowidthjoiner]
+#             [@DualLinkIsol @DualLinkInit @RightLinkIsol]' lookup connectLeft;
+# 
+#     sub  
+#             [@DualLinkIsol @DualLinkFina]'                lookup connectRight 
+#                 [@DualLinkAny @RightLinkAny zerowidthjoiner];
+#     
+# } bhaForms;
 
-lookup connectBoth {
-    sub @DualLinkIsol by @DualLinkMedi ;
-    sub @DualLinkFina by @DualLinkMedi ;
-    sub @DualLinkInit by @DualLinkMedi ;
-} connectBoth;
+lookup bhaInit {
+    sub bhaMalayalam-syriac  by bhaMalayalam-syriac.init ;
+} bhaInit;
 
-lookup connectLeft {
-    sub @DualLinkIsol  by @DualLinkFina ;
-    sub @DualLinkInit  by @DualLinkMedi ;
-    sub @RightLinkIsol by @RightLinkFina ;
-} connectLeft;
-
-lookup connectRight {
-    sub @DualLinkIsol by @DualLinkInit ;
-    sub @DualLinkFina by @DualLinkMedi ;
-} connectRight;
-
-lookup bhaForms {
+# Left joining bha
+lookup bhaForms { # 0866 bha should only produces the initial bha
   lookupflag IgnoreMarks ;
-    sub [@DualLinkInit @DualLinkMedi zerowidthjoiner]
-            [@DualLinkIsol @DualLinkInit @DualLinkFina]'  lookup connectBoth  
-                [@DualLinkAny @RightLinkAny zerowidthjoiner];
-    
-    sub [@DualLinkInit @DualLinkMedi zerowidthjoiner]
-            [@DualLinkIsol @DualLinkInit @RightLinkIsol]' lookup connectLeft;
+    sub bhaMalayalam-syriac' lookup bhaInit @DualLinkIsol ;
+    sub bhaMalayalam-syriac' lookup bhaInit @DualLinkInit ;
+    sub bhaMalayalam-syriac' lookup bhaInit @RightLinkIsol ;
+    sub bhaMalayalam-syriac.init @DualLinkIsol' by @DualLinkFina ;
+    sub bhaMalayalam-syriac.init @DualLinkInit' by @DualLinkMedi ;
+    sub bhaMalayalam-syriac.init @RightLinkIsol'  by @RightLinkFina ;
 
-    sub  
-            [@DualLinkIsol @DualLinkFina]'                lookup connectRight 
-                [@DualLinkAny @RightLinkAny zerowidthjoiner];
-    
 } bhaForms;
-
 
 }   #end do - Idiqlat
 
@@ -290,7 +306,6 @@ lookup NnaTtaMalayalamLigature {
     sub nnaMalayalam-syriac ttaMalayalam-syriac by nnaMalayalam_ttaMalayalam-syriac ;
     sub nnaMalayalam-syriac.init ttaMalayalam-syriac.medi by nnaMalayalam_ttaMalayalam-syriac.init ;
     sub nnaMalayalam-syriac.init ttaMalayalam-syriac.fina by nnaMalayalam_ttaMalayalam-syriac ;
-    sub nnaMalayalam-syriac.init ttaMalayalam-syriac.medi by nnaMalayalam_ttaMalayalam-syriac.init ;
     sub nnaMalayalam-syriac.medi ttaMalayalam-syriac.medi by nnaMalayalam_ttaMalayalam-syriac.medi ;
     sub nnaMalayalam-syriac.medi ttaMalayalam-syriac.fina by nnaMalayalam_ttaMalayalam-syriac.fina ;
 } NnaTtaMalayalamLigature ;
