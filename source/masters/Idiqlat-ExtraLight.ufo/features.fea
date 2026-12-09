@@ -1063,6 +1063,7 @@ lookup DalathRukkakha {
         sub bhaMalayalam-syriac' lookup bhaInit @DualLinkIsol;
         sub bhaMalayalam-syriac' lookup bhaInit @DualLinkInit;
         sub bhaMalayalam-syriac' lookup bhaInit @RightLinkIsol;
+        sub bhaMalayalam-syriac' lookup bhaInit zerowidthjoiner;
         sub bhaMalayalam-syriac.init @DualLinkIsol' by @DualLinkFina;
         sub bhaMalayalam-syriac.init @DualLinkInit' by @DualLinkMedi;
         sub bhaMalayalam-syriac.init @RightLinkIsol' by @RightLinkFina;
