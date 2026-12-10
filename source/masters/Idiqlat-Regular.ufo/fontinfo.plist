@@ -13,7 +13,7 @@
   <key>familyName</key>
   <string>Idiqlat</string>
   <key>openTypeHeadCreated</key>
-  <string>2026/11/25 14:18:15</string>
+  <string>2026/12/10 11:09:16</string>
   <key>openTypeHheaAscender</key>
   <integer>2233</integer>
   <key>openTypeHheaDescender</key>
@@ -224,6 +224,12 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
         <string>East Syriac Marcus Opentype design</string>
         <key>url</key>
         <string>https://github.com/SparksoftSystems/Syriac-Fonts</string>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>István Perczel and Emy Merin Joy</string>
+        <key>role</key>
+        <string>Garshuni Malayalam research</string>
       </dict>
     </array>
   </dict>

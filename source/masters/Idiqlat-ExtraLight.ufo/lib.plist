@@ -211,7 +211,6 @@
     <string>ordfeminine</string>
     <string>guillemetleft</string>
     <string>logicalnot</string>
-    <string>softhyphen</string>
     <string>degree</string>
     <string>plusminus</string>
     <string>asciicircum</string>
@@ -860,7 +859,6 @@
     <string>ordfeminine</string>
     <string>guillemetleft</string>
     <string>logicalnot</string>
-    <string>softhyphen</string>
     <string>degree</string>
     <string>plusminus</string>
     <string>asciicircum</string>
@@ -1959,8 +1957,6 @@
     <string>six.latn</string>
     <key>sixperemspace</key>
     <string>uni2006</string>
-    <key>softhyphen</key>
-    <string>uni00AD</string>
     <key>ssaMalayalam-syriac</key>
     <string>uni086A</string>
     <key>ssaMalayalam-syriac.fina</key>

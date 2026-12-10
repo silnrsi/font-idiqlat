@@ -3,7 +3,7 @@ title: Idiqlat - Announcement
 fontversion: 2.200
 ---
 
-We are very pleased to announce a new release of _Idiqlat_, a  font for the East Syriac style of the Syriac script.
+We are very pleased to announce a new release of _Idiqlat_, a  font for the East Syriac style of the Syriac script. With this release, we have added support for the Syriac Supplement characters. It was discovered that the letter _bha_ should be left-joining rather than non-joining. Idiqlat supports the left-joining behavior although Unicode has not yet been updated to document _bha_ as a left-joining character.
 
 ### Changes
 
