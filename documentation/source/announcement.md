@@ -7,7 +7,7 @@ We are very pleased to announce a new release of _Idiqlat_, a  font for the East
 
 ### Changes
 
-This release includes the following changes for this version:
+The main change for this version of the font is to add support for Garshuni Malayalam. Specifically, this release includes the following changes for this version:
 
 #### New
 
