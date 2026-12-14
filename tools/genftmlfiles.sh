@@ -15,8 +15,8 @@ then
 	exit 2
 fi
 
-prevfont="references/v2.100/Idiqlat-Regular.ttf"
-prevver="2.1"
+prevfont="references/v2.200/Idiqlat-Regular.ttf"
+prevver="2.2"
 
 commonParams=( \
 	--prevfont "$prevfont"  \

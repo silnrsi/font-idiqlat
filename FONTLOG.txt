@@ -24,6 +24,17 @@ ChangeLog
 ---------
 (This should list both major and minor changes, most recent first.)
 
+### 2027 xxx xx (WSTech team) Idiqlat Version 2.xxx (production release)
+
+#### New
+
+- Added characters:
+  - 
+
+#### Changed
+
+- 
+
 ### 2026 Dec 14 (WSTech team) Idiqlat Version 2.200 (production release)
 
 #### New

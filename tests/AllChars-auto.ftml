@@ -4,7 +4,7 @@
   <head>
     <comment>Background colors: light red: a character is missing from UFO; else light orange: includes a character from Unicode version 17.0 or later; else light green: a character is new in this version of the font</comment>
     <fontscale>200</fontscale>
-    <fontsrc label="2.1">url(../references/v2.100/Idiqlat-Regular.ttf)</fontsrc>
+    <fontsrc label="2.2">url(../references/v2.200/Idiqlat-Regular.ttf)</fontsrc>
     <fontsrc label="ExLt">url(../results/Idiqlat-ExtraLight.ttf)</fontsrc>
     <fontsrc label="Lt">url(../results/Idiqlat-Light.ttf)</fontsrc>
     <fontsrc label="Reg">url(../results/Idiqlat-Regular.ttf)</fontsrc>
@@ -177,7 +177,11 @@
     </test>
     <test label="U+00AC">
       <comment>logicalnot</comment>
-      <string>\u0000AC \u0000AD \u0000AE \u0000AF \u0000B0 \u0000B1 \u0000B2 \u0000B3 \u0000B4 \u0000B5 \u0000B6 \u0000B7 \u0000B8 \u0000B9 \u0000BA</string>
+      <string>\u0000AC</string>
+    </test>
+    <test label="U+00AE">
+      <comment>registered</comment>
+      <string>\u0000AE \u0000AF \u0000B0 \u0000B1 \u0000B2 \u0000B3 \u0000B4 \u0000B5 \u0000B6 \u0000B7 \u0000B8 \u0000B9 \u0000BA</string>
     </test>
     <test label="U+00BB">
       <comment>guillemetright</comment>
@@ -239,7 +243,7 @@
       <comment>ringcomb</comment>
       <string>\u0025CC\u00030A</string>
     </test>
-    <test background="#f0fff0" label="U+0311">
+    <test label="U+0311">
       <comment>invbrevecomb</comment>
       <string>\u0025CC\u000311</string>
     </test>
@@ -399,7 +403,7 @@
       <comment>pe-syriac</comment>
       <string>\u000726 \u000726\u00200D \u00200D\u000726\u00200D \u00200D\u000726 \u000726\u000726\u000726 </string>
     </test>
-    <test background="#f0fff0" label="U+0727">
+    <test label="U+0727">
       <comment>reversedpe-syriac</comment>
       <string>\u000727 \u000727\u00200D \u00200D\u000727\u00200D \u00200D\u000727 \u000727\u000727\u000727 </string>
     </test>
@@ -451,47 +455,47 @@
       <comment>feSogdian-syriac</comment>
       <string>\u00074F \u00074F\u00200D \u00200D\u00074F\u00200D \u00200D\u00074F \u00074F\u00074F\u00074F </string>
     </test>
-    <test background="#f0fff0" label="U+0860">
+    <test label="U+0860">
       <comment>ngaMalayalam-syriac</comment>
       <string>\u000860 \u000860\u00200D \u00200D\u000860\u00200D \u00200D\u000860 \u000860\u000860\u000860 </string>
     </test>
-    <test background="#f0fff0" label="U+0861">
+    <test label="U+0861">
       <comment>jaMalayalam-syriac</comment>
       <string>\u000861</string>
     </test>
-    <test background="#f0fff0" label="U+0862">
+    <test label="U+0862">
       <comment>nyaMalayalam-syriac</comment>
       <string>\u000862 \u000862\u00200D \u00200D\u000862\u00200D \u00200D\u000862 \u000862\u000862\u000862 </string>
     </test>
-    <test background="#f0fff0" label="U+0863">
+    <test label="U+0863">
       <comment>ttaMalayalam-syriac</comment>
       <string>\u000863 \u000863\u00200D \u00200D\u000863\u00200D \u00200D\u000863 \u000863\u000863\u000863 </string>
     </test>
-    <test background="#f0fff0" label="U+0864">
+    <test label="U+0864">
       <comment>nnaMalayalam-syriac</comment>
       <string>\u000864 \u000864\u00200D \u00200D\u000864\u00200D \u00200D\u000864 \u000864\u000864\u000864 </string>
     </test>
-    <test background="#f0fff0" label="U+0865">
+    <test label="U+0865">
       <comment>nnnaMalayalam-syriac</comment>
       <string>\u000865 \u000865\u00200D \u00200D\u000865\u00200D \u00200D\u000865 \u000865\u000865\u000865 </string>
     </test>
-    <test background="#f0fff0" label="U+0866">
+    <test label="U+0866">
       <comment>bhaMalayalam-syriac</comment>
       <string>\u000866</string>
     </test>
-    <test background="#f0fff0" label="U+0867">
+    <test label="U+0867">
       <comment>raMalayalam-syriac</comment>
       <string>\u000867 \u00200D\u000867 </string>
     </test>
-    <test background="#f0fff0" label="U+0868">
+    <test label="U+0868">
       <comment>llaMalayalam-syriac</comment>
       <string>\u000868 \u000868\u00200D \u00200D\u000868\u00200D \u00200D\u000868 \u000868\u000868\u000868 </string>
     </test>
-    <test background="#f0fff0" label="U+0869">
+    <test label="U+0869">
       <comment>lllaMalayalam-syriac</comment>
       <string>\u000869 \u00200D\u000869 </string>
     </test>
-    <test background="#f0fff0" label="U+086A">
+    <test label="U+086A">
       <comment>ssaMalayalam-syriac</comment>
       <string>\u00086A \u00200D\u00086A </string>
     </test>

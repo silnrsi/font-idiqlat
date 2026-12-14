@@ -3,7 +3,7 @@
 <ftml version="1.0">
   <head>
     <fontscale>300</fontscale>
-    <fontsrc label="2.1">url(../references/v2.100/Idiqlat-Regular.ttf)</fontsrc>
+    <fontsrc label="2.2">url(../references/v2.200/Idiqlat-Regular.ttf)</fontsrc>
     <fontsrc label="ExLt">url(../results/Idiqlat-ExtraLight.ttf)</fontsrc>
     <fontsrc label="Lt">url(../results/Idiqlat-Light.ttf)</fontsrc>
     <fontsrc label="Reg">url(../results/Idiqlat-Regular.ttf)</fontsrc>

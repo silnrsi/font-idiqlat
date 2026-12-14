@@ -1,10 +1,18 @@
 \begin[class=fontproof]{document}
-\bidi-off
+\bidi-on
 
-\setTestFont[features="+clig,+kern"]
+% \setTestFont[features="+clig,+kern"]
+
+\setTestFont[size="18pt"]
 
 \section{Range test}
 
 \unicharchart[type=range,start=0700,end=074F]
+
+\unicharchart[type=range,start=0860,end=086F]
+
+%%%%% TESTS
+
+\proof[size="8,9,10,11,12,13,14,16,18"]{ܫܵܒܬܘܿࡩܲܡ}
 
 \end{document}
