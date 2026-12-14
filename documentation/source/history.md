@@ -3,7 +3,7 @@ title: Idiqlat - Version History
 fontversion: 2.200
 ---
 
-### 2026 Dec xx (WSTech team) Idiqlat Version 2.200 (production release)
+### 2026 Dec 14 (WSTech team) Idiqlat Version 2.200 (production release)
 
 #### New
 
